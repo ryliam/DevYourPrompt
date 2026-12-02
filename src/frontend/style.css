@@ -1,0 +1,288 @@
+@import "tailwindcss";
+:root {
+  color-scheme: light;
+  --bg: #f4f6f7;
+  --surface: #fff;
+  --ink: #172e31;
+  --muted: #51656a;
+  --line: #cdd8d8;
+  --accent: #116b61;
+  --soft: #e3f2ed;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #142023;
+  --surface: #1b2b2e;
+  --ink: #ecf4f2;
+  --muted: #afc4c6;
+  --line: #3a5255;
+  --accent: #9ad9c9;
+  --soft: #29403d;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.bar,
+main {
+  max-width: 1220px;
+  margin: auto;
+  padding: 0 clamp(16px, 4vw, 48px);
+}
+.bar,
+.brand,
+.intro,
+.model,
+.panel-title,
+.actions,
+.meta,
+footer,
+summary,
+.primary {
+  display: flex;
+  align-items: center;
+}
+.bar {
+  height: 68px;
+  justify-content: space-between;
+}
+.brand {
+  gap: 10px;
+  font-weight: 720;
+  letter-spacing: -0.04em;
+  font-size: 1.16rem;
+}
+.logo,
+.theme {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+}
+.logo {
+  background: #145e55;
+  color: white;
+}
+.theme {
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.theme svg {
+  width: 17px;
+}
+.intro {
+  justify-content: space-between;
+  gap: 14px;
+  margin: clamp(32px, 6vw, 72px) 0 30px;
+}
+.intro h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+  font-weight: 650;
+}
+.intro p,
+.empty p,
+small,
+.meta,
+footer {
+  color: var(--muted);
+}
+.intro p {
+  margin-top: 10px;
+}
+.model {
+  gap: 8px;
+  white-space: nowrap;
+  font-size: 0.875rem;
+  border: 1px solid var(--line);
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: var(--surface);
+}
+i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a67529;
+}
+i[data-online="true"] {
+  background: #269672;
+}
+.panels {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+section {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.panel-title {
+  padding: 18px 22px;
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.panel-title svg {
+  width: 19px;
+  color: var(--accent);
+}
+h2 {
+  font-size: 1.08rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+form {
+  padding: 20px;
+}
+textarea,
+input {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  color: var(--ink);
+}
+textarea {
+  min-height: 256px;
+  line-height: 1.65;
+}
+textarea::placeholder {
+  color: var(--muted);
+}
+.meta,
+.actions {
+  justify-content: space-between;
+  gap: 12px;
+}
+.meta {
+  font-size: 0.8rem;
+  margin: 6px 0 18px;
+}
+.primary {
+  gap: 8px;
+  background: #145e55;
+  color: #fff;
+  padding: 11px 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.primary:disabled {
+  opacity: 0.62;
+  cursor: default;
+}
+summary {
+  cursor: pointer;
+  gap: 8px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+summary::after {
+  content: "+";
+  margin-left: auto;
+}
+details[open] summary::after {
+  content: "−";
+}
+details {
+  border-block: 1px solid var(--line);
+  padding: 14px 0;
+}
+details label,
+input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+.actions {
+  margin-top: 18px;
+}
+.reader {
+  min-height: 412px;
+  padding: 24px;
+  display: grid;
+}
+.empty {
+  align-self: center;
+  text-align: center;
+  max-width: 320px;
+  margin: auto;
+}
+.empty svg {
+  color: var(--accent);
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 15px;
+  padding: 9px;
+  background: var(--soft);
+  border-radius: 10px;
+}
+.empty h3,
+article h3 {
+  font-weight: 650;
+}
+.empty p {
+  font-size: 0.925rem;
+  margin-top: 6px;
+}
+article h3 {
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+article p,
+article ul {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+article ul {
+  list-style: disc;
+  padding-left: 22px;
+}
+article {
+  overflow-wrap: anywhere;
+}
+footer {
+  gap: 8px;
+  font-size: 0.85rem;
+  margin: 20px 0 40px;
+}
+aside {
+  padding: 16px;
+  border: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 780px) {
+  .panels {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .reader {
+    min-height: 220px;
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "prompt": "Donne deux synonymes de rapide.",
+    "result": {
+      "intent": "Trouver deux synonymes d’un mot.",
+      "analysis": "Vous précisez le mot et le nombre de réponses. Cela suffit pour une recherche de vocabulaire courante.",
+      "recommendations": [],
+      "learning_takeaway": "Une contrainte courte suffit quand le livrable est évident.",
+      "clarifying_question": null
+    }
+  },
+  {
+    "prompt": "Prépare ça pour demain.",
+    "result": {
+      "intent": "Préparer un élément encore indéterminé.",
+      "analysis": "L’échéance est claire. Le mot « ça » laisse le modèle choisir lui-même ce qu’il doit produire.",
+      "recommendations": [
+        "Nommez le document ou l’action pour que la réponse porte sur le bon objet."
+      ],
+      "learning_takeaway": "Vérifiez que chaque renvoi reste compréhensible hors de la conversation.",
+      "clarifying_question": "Que souhaitez-vous avoir en main demain ?"
+    }
+  },
+  {
+    "prompt": "Organise un atelier de deux heures pour huit collègues. Deux salles sont disponibles. Propose un déroulé par demi-heure. Le niveau du groupe est inconnu.",
+    "result": {
+      "intent": "Structurer un atelier en fonction du temps, des participants et des locaux.",
+      "analysis": "La durée, l’effectif, les salles et le découpage sont définis. Sans thème ni objectif d’apprentissage, les activités risquent de rester génériques. Le niveau est explicitement inconnu.",
+      "recommendations": [
+        "Précisez le savoir-faire visé pour orienter le choix des activités.",
+        "Prévoyez une courte activité initiale pour adapter la difficulté au groupe."
+      ],
+      "learning_takeaway": "Appuyez les suggestions sur les informations effectivement disponibles.",
+      "clarifying_question": "Que devraient savoir faire les participants à la fin ?"
+    }
+  }
+]

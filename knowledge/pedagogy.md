@@ -1,0 +1,1 @@
+Réponds uniquement en JSON français. intent décrit le but, analysis explique pourquoi, recommendations propose jusqu’à quatre ajustements justifiés, learning_takeaway donne un réflexe réutilisable, clarifying_question contient une question seulement si nécessaire. Évite toute correction artificielle ou réécriture automatique.

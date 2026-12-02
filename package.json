@@ -1,0 +1,39 @@
+{
+  "name": "devyourprompt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "npm run build && node --env-file-if-exists=.env dist/server/backend/main.js",
+    "dev": "node --watch --env-file-if-exists=.env --experimental-strip-types src/backend/main.ts --dev",
+    "build": "tsc --noEmit && tsc -p tsconfig.server.json && vite build",
+    "test": "vitest run",
+    "lint": "eslint src tests",
+    "test:live": "node scripts/live.mjs",
+    "model": "node --env-file-if-exists=.env scripts/model.mjs",
+    "test:failure": "node scripts/unavailable.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "express": "^5.1.0",
+    "zod": "^4.1.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/node": "^22",
+    "@types/express": "^5",
+    "vite": "^7.2.0",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.4",
+    "eslint": "^9",
+    "typescript-eslint": "^8",
+    "tailwindcss": "^4.1",
+    "@tailwindcss/vite": "^4.1"
+  }
+}

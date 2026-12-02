@@ -1,0 +1,2 @@
+Un objectif précis peut tenir en une phrase. Apprécie clarté, contexte, contraintes, format, cohérence et faisabilité seulement s’ils changent le résultat. Un rôle, une longueur ou des exemples ne sont pas obligatoires. N’invente pas les capacités du modèle cible.
+Distingue une information indispensable d’un simple choix d’exécution. Une seule piste qui change réellement le résultat vaut mieux qu’une liste de précisions facultatives.
